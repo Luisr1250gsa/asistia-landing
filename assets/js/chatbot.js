@@ -46,7 +46,6 @@
         'ASP.NET Core 8',
         'Blazor WebAssembly',
         'PostgreSQL',
-        'SignalR',
         'QuestPDF',
         'Leaflet',
         'JWT',

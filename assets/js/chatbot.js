@@ -10,7 +10,7 @@
   if (!launcher || !windowEl || !closeBtn || !messagesEl || !actionsEl || !widgetEl) return;
 
   const EMAIL_ASESORAMIENTO = 'mailto:AsesoramientoAsistia@outlook.es';
-  const EMAIL_TECNICO = 'mailto:asistia.web@outlook.com';
+  const EMAIL_TECNICO = 'mailto:AsesoramientoAsistia@outlook.es';
   const GUIA_URL = '#guia';
 
   let voiceEnabled = true;
@@ -45,9 +45,11 @@
       bullets: [
         'ASP.NET Core 8',
         'Blazor WebAssembly',
+        'PostgreSQL',
         'SignalR',
         'QuestPDF',
-        'SQL Server',
+        'Leaflet',
+        'JWT',
         'Docker'
       ],
       actions: ['crecimiento', 'seguridad', 'cta_tecnico']

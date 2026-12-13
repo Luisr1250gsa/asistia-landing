@@ -82,7 +82,6 @@ pagina-web-ASISTIA/
 | Tipo          | Email                              |
 |---------------|------------------------------------|
 | Asesoramiento | AsesoramientoAsistia@outlook.es    |
-| Gerencia      | AsesoramientoAsistia@outlook.es            |
 
 ---
 

@@ -92,11 +92,18 @@
         'Puedes solicitar una demo o pedir asesoramiento directo para revisar el encaje de ASIST·IA en tu empresa.',
         'Si tu prioridad es valorar operativa, personalización o enfoque técnico, el siguiente paso natural es una conversación guiada.'
       ],
-      actions: ['cta_demo', 'cta_email', 'inicio']
+      actions: ['cta_demo_visual', 'cta_demo', 'cta_email', 'inicio']
     }
   };
 
   const CTA_MAP = {
+    cta_demo_visual: {
+      label: 'Probar la demo visual',
+      type: 'link',
+      href: 'https://pruebas-pwa.vercel.app',
+      primary: true,
+      newTab: true
+    },
     cta_demo: {
       label: 'Solicitar demo',
       type: 'link',
@@ -350,7 +357,7 @@
           a.textContent = cta.label;
           a.href = cta.href;
 
-          if (cta.href.startsWith('mailto:')) {
+          if (cta.newTab || cta.href.startsWith('mailto:')) {
             a.target = '_blank';
             a.rel = 'noopener noreferrer';
           }

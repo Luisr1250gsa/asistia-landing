@@ -57,7 +57,7 @@
     seguridad: {
       question: '¿Es una aplicación segura a nivel de ciberseguridad?',
       answer: [
-        'Sí. ASIST·IA se ha trabajado con un enfoque serio de ciberseguridad, incorporando revisiones de seguridad y una capa adicional de autenticación mediante Google Authenticator.',
+        'Sí. ASIST·IA se ha trabajado con un enfoque serio de ciberseguridad, incorporando una capa adicional de autenticación mediante Google Authenticator.',
         'Esa verificación basada en códigos temporales TOTP añade una protección adicional al acceso y refuerza el nivel de control sobre la autenticación.'
       ],
       actions: ['stack', 'diferencia', 'cta_tecnico']
